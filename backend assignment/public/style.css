@@ -1,0 +1,108 @@
+/* Main container */
+#container {
+  width: 90vw;
+  max-width: 600px;
+  margin: auto;
+  margin-top: 80px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  background: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Form input & button */
+#container > form {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#container > form > input {
+  flex: 1;
+  border-radius: 6px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+#container > form > input:focus {
+  border: 1px solid #4caf50;
+}
+
+/* Buttons (filters, clear, add) */
+button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #f0f0f0;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #dcdcdc;
+  transform: scale(1.03);
+}
+
+/* Filters section */
+#filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+#filters button {
+  min-width: 80px;
+}
+
+/* Active filter button */
+.active {
+  background-color: #4caf50;
+  color: white;
+  font-weight: bold;
+}
+
+/* Todos container */
+.todo {
+  border: 1px solid #e0e0e0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  background: #fafafa;
+  transition: transform 0.2s ease;
+}
+
+.todo:hover {
+  transform: translateY(-2px);
+}
+
+/* Task text */
+.todo h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #333;
+}
+
+/* Buttons inside todo */
+.todo button {
+  margin-left: 6px;
+}
+
+/* Clear Completed button */
+#clear-completed {
+  background-color: #ff4d4d;
+  color: white;
+  font-weight: bold;
+}
+
+#clear-completed:hover {
+  background-color: #e60000;
+}
